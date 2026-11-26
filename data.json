@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": 6,
-    "updatedAt": "2026-11-26T12:04:43.774Z",
+    "version": 7,
+    "updatedAt": "2026-11-26T12:07:11.085Z",
     "forceReloadAt": 0,
     "display": {
       "fullBleed": true,
@@ -13,9 +13,9 @@
   "students": {
     "ogrenci1": {
       "id": "ogrenci1",
-      "name": "Ozan ÖZ",
-      "upperName": "OZAN ÖZ",
-      "classInfo": "11.Sınıf - 100",
+      "name": "Ömer Faruk Beyaz",
+      "upperName": "ÖMER FARUK BEYAZ",
+      "classInfo": "9.Sınıf - 112",
       "photo": "",
       "secondaryMenu": [
         {
