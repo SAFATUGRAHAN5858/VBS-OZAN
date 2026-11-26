@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": 2,
-    "updatedAt": "2026-11-26T10:18:30.499Z",
+    "version": 3,
+    "updatedAt": "2026-11-26T12:03:01.375Z",
     "forceReloadAt": 0,
     "display": {
       "fullBleed": true,
@@ -50,9 +50,22 @@
         }
       ],
       "grades": {
-        "term1Average": "0.0000",
+        "term1Average": "96.6700",
         "term2Average": "0.0000",
-        "term1": [],
+        "term1": [
+          {
+            "course": "Matematik (2 Saat)",
+            "rows": [
+              {
+                "label": "Sınav",
+                "s1": "95",
+                "s2": "95",
+                "s3": "100"
+              }
+            ],
+            "score": "96.67"
+          }
+        ],
         "term2": []
       },
       "attendance": {
