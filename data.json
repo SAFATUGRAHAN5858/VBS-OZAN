@@ -1,11 +1,11 @@
 {
   "meta": {
-    "version": 5,
-    "updatedAt": "2026-11-26T12:03:58.350Z",
+    "version": 6,
+    "updatedAt": "2026-11-26T12:04:43.774Z",
     "forceReloadAt": 0,
     "display": {
       "fullBleed": true,
-      "zoom": 135,
+      "zoom": 127,
       "width": 100,
       "sidePadding": 6
     }
