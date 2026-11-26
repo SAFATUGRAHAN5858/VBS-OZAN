@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": 1,
-    "updatedAt": "",
+    "version": 2,
+    "updatedAt": "2026-11-26T10:18:30.499Z",
     "forceReloadAt": 0,
     "display": {
       "fullBleed": true,
@@ -13,8 +13,8 @@
   "students": {
     "ogrenci1": {
       "id": "ogrenci1",
-      "name": "Öğrenci Adı Soyadı",
-      "upperName": "ÖĞRENCİ ADI SOYADI",
+      "name": "Ozan ÖZ",
+      "upperName": "OZAN ÖZ",
       "classInfo": "11.Sınıf - 100",
       "photo": "",
       "secondaryMenu": [
