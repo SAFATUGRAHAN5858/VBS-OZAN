@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "version": 1,
+    "updatedAt": "",
+    "forceReloadAt": 0,
+    "display": {
+      "fullBleed": true,
+      "zoom": 100,
+      "width": 100,
+      "sidePadding": 11
+    }
+  },
+  "students": {
+    "ogrenci1": {
+      "id": "ogrenci1",
+      "name": "Öğrenci Adı Soyadı",
+      "upperName": "ÖĞRENCİ ADI SOYADI",
+      "classInfo": "11.Sınıf - 100",
+      "photo": "",
+      "secondaryMenu": [
+        {
+          "id": "okul-randevu",
+          "title": "Okul Randevu",
+          "icon": "randevu",
+          "action": "randevu-modal"
+        },
+        {
+          "id": "ders-devamsizliklari",
+          "title": "Ders Devamsızlıkları",
+          "icon": "ders_devam",
+          "action": "subpage"
+        },
+        {
+          "id": "nakil",
+          "title": "Nakil Bilgileri",
+          "icon": "nakil",
+          "action": "subpage"
+        },
+        {
+          "id": "sorumluluk",
+          "title": "Sorumluluk Bilgileri",
+          "icon": "sorumluluk",
+          "action": "subpage"
+        },
+        {
+          "id": "aldigi-belgeler",
+          "title": "Aldığı Belgeler",
+          "icon": "belgeler",
+          "action": "subpage"
+        }
+      ],
+      "grades": {
+        "term1Average": "0.0000",
+        "term2Average": "0.0000",
+        "term1": [],
+        "term2": []
+      },
+      "attendance": {
+        "excused": "0 Gün",
+        "unexcused": "0 Gün",
+        "records": []
+      },
+      "exams": {
+        "byCourse": [],
+        "byDate": [],
+        "past": []
+      },
+      "branchAverages": {
+        "term1": [],
+        "term2": []
+      },
+      "yearEndGrades": [],
+      "certificates": [],
+      "schedule": {
+        "pazartesi": [],
+        "sali": [],
+        "carsamba": [],
+        "persembe": [],
+        "cuma": []
+      },
+      "notifications": []
+    }
+  }
+}
