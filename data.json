@@ -1,13 +1,13 @@
 {
   "meta": {
-    "version": 3,
-    "updatedAt": "2026-11-26T12:03:01.375Z",
+    "version": 4,
+    "updatedAt": "2026-11-26T12:03:54.431Z",
     "forceReloadAt": 0,
     "display": {
       "fullBleed": true,
-      "zoom": 100,
+      "zoom": 135,
       "width": 100,
-      "sidePadding": 11
+      "sidePadding": 6
     }
   },
   "students": {
